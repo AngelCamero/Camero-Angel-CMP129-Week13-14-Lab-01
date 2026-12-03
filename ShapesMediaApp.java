@@ -33,7 +33,7 @@ public class ShapesMediaApp extends Application {
         primaryStage.setTitle("Shapes :D");
         primaryStage.setScene(scene);
         primaryStage.show();
-        String url = "https://dn801702.us.archive.org/0/items/soundcloud-222379095/222379095.mp3";
+        String url = "https://dn710108.ca.archive.org/0/items/cyberpunk-2077-soundtrack-i-really-want-to-stay-at-your-house-by-rosa-walton-hallie-coggins/CYBERPUNK%202077%20SOUNDTRACK%20-%20I%20REALLY%20WANT%20TO%20STAY%20AT%20YOUR%20HOUSE%20by%20Rosa%20Walton%20%26%20Hallie%20Coggins.mp3";
 
         Media media = new Media(url);
 
